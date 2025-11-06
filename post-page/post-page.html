@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConsultBlog - Post</title>
+    <link rel="stylesheet" href="post-page.css">
+</head>
+<body>
+    <header class="top-bar">
+        <nav class="navbar">
+            <a class="logo" href="home.html">ConsultBlog</a>
+            <ul class="menu">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="#">Sobre</a></li>
+                <li><a href="contact-us.html">Contato</a></li>
+                <li><a href="#">Newsletter</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="post-container">
+        <section class="post-header">
+            <figure class="post-cover">
+                <img id="post-image" src="img1.jpg" alt="Imagem ilustrativa sobre consumo consciente" loading="lazy">
+            </figure>
+            <div class="post-heading">
+                <p class="post-subtitle">Consciência de consumo</p>
+                <h1 id="post-title">Carregando...</h1>
+                <p class="post-meta">Por <span id="post-author">ConsultBlog</span></p>
+            </div>
+        </section>
+
+        <section class="post-layout">
+            <aside class="sidebar left" aria-label="Publicidade">
+                <div class="ad">Mercado Livre</div>
+                <div class="ad">Booking</div>
+                <div class="ad">Airbnb</div>
+            </aside>
+
+            <article class="post-content" aria-live="polite">
+                <div id="post-content" class="post-sections">
+                    <p class="post-message">Carregando conteúdo...</p>
+                </div>
+                <nav class="post-navigation" aria-label="Navegação entre posts">
+                    <a id="prev-post" class="post-nav-btn disabled" href="#" aria-disabled="true">&larr; Post anterior</a>
+                    <a id="next-post" class="post-nav-btn disabled" href="#" aria-disabled="true">Próximo post &rarr;</a>
+                </nav>
+            </article>
+
+            <aside class="sidebar right" aria-label="Publicidade">
+                <div class="ad">Decolar</div>
+                <div class="ad">Havan</div>
+                <div class="ad">Outback</div>
+            </aside>
+        </section>
+    </main>
+    <!-- Colocar footer e header em arquivos próprios e separados -->
+    <footer>
+        <p>ConsultBlog © 2025. Todos os direitos reservados.</p>
+        <div class="socials">
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733635.png" alt="Instagram"></a>
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter"></a>
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="LinkedIn"></a>
+        </div>
+    </footer>
+
+    <script src="post-page.js"></script>
+</body>
+</html>

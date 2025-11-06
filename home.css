@@ -83,6 +83,13 @@ main p {
   margin-top: 50px;
 }
 
+.posts-message {
+  text-align: center;
+  color: #666;
+  font-size: 1rem;
+  padding: 40px 0;
+}
+
 .post {
   flex-direction: column;
   text-align: center;
