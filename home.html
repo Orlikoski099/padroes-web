@@ -6,6 +6,7 @@
   <title>ConsuBlog HomePage</title>
   <link rel="stylesheet" type="text/css" href="home.css">
   <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="newsletter/newsletter.css">
 </head>
 
 <body>
@@ -16,7 +17,7 @@
       <a href="home.html">Home</a>
       <a href="#">Sobre</a>
       <a href="contact-us.html">Contato</a>
-      <a href="#">Newsletter</a>
+      <a href="#newsletter-section">Newsletter</a>
     </nav>
   </header>
 
@@ -43,7 +44,31 @@
     <section class="posts" id="posts-container">
       <p class="posts-message">Carregando posts...</p>
     </section>
+
+    <section class="newsletter" id="newsletter-section" aria-labelledby="newsletter-heading">
+      <div class="newsletter-container">
+          <div class="image-section">
+              <img src="newsletter/woman_with_computer.jpg" alt="Mulher utilizando um computador sentada em um sofá azul">
+          </div>
+          <div class="form-section">
+              
+              <h2 id="newsletter-heading">Inscreva-se em nossa Newsletter</h2>
+              <form>
+                  <div class="form-group">
+                      <label for="nome">Nome Completo</label>
+                      <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+                  </div>
+                  <div class="form-group">
+                      <label for="email">E-mail</label>
+                      <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+                  </div>
+                  <button type="submit">Inscrever</button>
+              </form>
+          </div>
+        </div>
+    </section>
   </main>
+
 
   <footer>
     <p>© 2025 ConsuBlog. Todos os direitos reservados.</p>
