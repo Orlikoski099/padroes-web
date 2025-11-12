@@ -3,49 +3,49 @@ document.addEventListener("DOMContentLoaded", () => {
     hydratePostPage(postId);
 });
 
-//Carregar dinamicamente com a quantidade de posts/pastas existentes
+//TODO: Carregar dinamicamente com a quantidade de posts/pastas existentes
 const POST_SEQUENCE = ["1", "2", "3", "4", "5", "6", "7", "8"];
 const NAV_LABELS = {
     prev: "\u2190 Post anterior",
     next: "Próximo post \u2192"
 };
 
-// Colocar imagens e alts no post.json da pasta posts
+//TODO: Colocar url das imagens e seus alts dentro post.json da pasta posts
 const POST_IMAGE_MAP = {
     default: {
-        src: "img1.jpg",
+        src: "../posts/post1/img1.jpg",
         alt: "Imagem ilustrativa sobre consumo consciente"
     },
     "1": {
-        src: "img1.jpg",
+        src: "../posts/post1/img1.jpg",
         alt: "Pessoas observando diversos itens de consumo"
     },
     "2": {
-        src: "img2.jpg",
+        src: "../posts/post2/img2.jpg",
         alt: "Pessoa carregando múltiplas sacolas de compras"
     },
     "3": {
-        src: "img3.gif",
+        src: "../posts/post3/img3.gif",
         alt: "Pessoa sendo engolida por um celular representando consumo digital"
     },
     "4": {
-        src: "img4.jpeg",
+        src: "../posts/post4/img4.jpeg",
         alt: "Composição com estímulos visuais de consumo"
     },
     "5": {
-        src: "img5.webp",
+        src: "../posts/post5/img5.webp",
         alt: "Produtos variados simbolizando diferentes tipos de consumo"
     },
     "6": {
-        src: "img6.webp",
+        src: "../posts/post6/img6.webp",
         alt: "Pessoa refletindo sobre compras em excesso"
     },
     "7": {
-        src: "img5.webp",
+        src: "../posts/post5/img5.webp",
         alt: "Produtos variados simbolizando diferentes tipos de consumo"
     },
     "8": {
-        src: "img6.webp",
+        src: "../posts/post6/img6.webp",
         alt: "Pessoa refletindo sobre compras em excesso"
     }
 };
@@ -93,7 +93,7 @@ async function hydratePostPage(postId) {
     authorEl.textContent = "ConsultBlog";
 
     try {
-        const response = await fetch(`./posts/post${postId}/post.json`, { cache: "no-cache" });
+        const response = await fetch(`../posts/post${postId}/post.json`, { cache: "no-cache" });
 
         if (!response.ok) {
             throw new Error(`Não foi possível carregar o post ${postId}`);
