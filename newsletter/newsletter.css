@@ -25,7 +25,7 @@ main {
         
 .newsletter-container {
     display: flex;
-    background-color: #978d79;
+    background-color: #FFF;
     border-radius: 10px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     overflow: hidden;
@@ -57,7 +57,7 @@ main {
 label {
     display: block;
     margin-bottom: 5px;
-    color: #fff;
+    color: #000;
     font-weight: bold;
 }
 
@@ -71,15 +71,15 @@ input {
 
 input:focus {
     outline: none;
-    border-color: #007bff;
+    border-color: #777777;
 }
 
 button {
     display: block;
     width: 50%;
     padding: 12px;
-    background-color: #007bff;
-    color: white;
+    background-color: #777777;
+    color: #FFF;
     border: none;
     border-radius: 20px;
     font-size: 16px;
@@ -90,7 +90,7 @@ button {
 }
 
 button:hover {
-    background-color: #0056b3;
+    background-color: #525252;
 }
 
 @media (max-width: 768px) {
