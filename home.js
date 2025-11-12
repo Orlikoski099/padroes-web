@@ -73,8 +73,16 @@ async function renderHomePosts() {
 
     container.innerHTML = "";
 
-    posts.forEach((postData) => {
+    posts.forEach((postData, index) => {
         container.appendChild(createPostCard(postData));
+
+        if (index < posts.length - 1) {
+            const ad = document.createElement("div");
+            ad.className = "ad mobile";
+            ad.textContent = "Publicidade";
+
+            container.appendChild(ad);
+        }
     });
 }
 

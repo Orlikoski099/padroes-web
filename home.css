@@ -1,3 +1,9 @@
+:root {
+  --color-surface: #ffffff;
+  --color-border: #e2e2e6;
+  --color-accent: #ff8a3d;
+}
+
 * {
   margin: 0;
   box-sizing: border-box;
@@ -64,12 +70,20 @@ nav.active {
 /* ===== CONTEÚDO PRINCIPAL ===== */
 main {
   display: flex;
+  gap: 30px;
+  padding: 0 24px;
+  justify-content: center;
+  margin: 60px auto;
+  max-width: 1220px;
+}
+
+main .content {
+  display: flex;
   flex-direction: column;
   align-items: center;
-  max-width: 1000px;
-  margin: 60px auto;
-  padding: 0 20px;
+  max-width: 820px;
   text-align: justify;
+  width: 100%;
 }
 
 main h2 {
@@ -83,6 +97,34 @@ main p {
   margin-bottom: 20px;
   color: #444;
   font-size: 1.05rem;
+}
+
+/* ===== ASIDE ===== */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ad {
+  align-items: center;
+  background-color: var(--color-surface);
+  border: 1px dashed var(--color-border);
+  border-radius: 14px;
+  display: flex;
+  padding: 2.5rem 1rem;
+  text-align: center;
+  font-weight: 600;
+  color: var(--color-accent);
+  justify-content: center;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  min-width: 200px;
+  height: 100%;
+}
+
+.ad.mobile {
+  display: none;
 }
 
 /* ===== POSTS ===== */
@@ -167,6 +209,16 @@ footer {
 }
 
 @media (max-width: 768px) {
+  main {
+    flex-direction: column;
+  }
+  .ad.desktop {
+    display: none;
+  }
+  .ad.mobile {
+    display: flex;
+    margin-bottom: 40px;
+  }
   .post a {
     flex-direction: column;
     align-items: center;
