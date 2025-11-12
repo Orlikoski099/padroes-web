@@ -90,7 +90,7 @@ async function hydratePostPage(postId) {
     imageEl.alt = imageInfo.alt;
 
     titleEl.textContent = "Carregando...";
-    authorEl.textContent = "ConsultBlog";
+    authorEl.textContent = "ConsuBlog";
 
     try {
         const response = await fetch(`../posts/post${postId}/post.json`, { cache: "no-cache" });
@@ -105,9 +105,9 @@ async function hydratePostPage(postId) {
         const author = (postData.author || "").trim();
 
         titleEl.textContent = title || `Post ${postId}`;
-        document.title = `${titleEl.textContent} | ConsultBlog`;
+        document.title = `${titleEl.textContent} | ConsuBlog`;
 
-        authorEl.textContent = author || "ConsultBlog";
+        authorEl.textContent = author || "ConsuBlog";
 
         renderPostSections(contentEl, postData.content);
     } catch (error) {
