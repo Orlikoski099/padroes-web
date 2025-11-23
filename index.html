@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="refresh" content="0; url=/home.html">
+    <title>ConsuBlog - Redirecionando...</title>
+    <style>
+        body {
+            font-family: "Helvetica Neue", Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f7f7f9;
+            color: #232323;
+        }
+        .loading {
+            text-align: center;
+        }
+        .loading h1 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        .loading p {
+            color: #5f6067;
+        }
+    </style>
+</head>
+<body>
+    <div class="loading">
+        <h1>ConsuBlog</h1>
+        <p>Redirecionando para a home...</p>
+    </div>
+    <script>
+        // Fallback caso o meta refresh não funcione
+        setTimeout(() => {
+            window.location.href = '/home.html';
+        }, 100);
+    </script>
+</body>
+</html>
