@@ -74,7 +74,7 @@ input:focus {
     border-color: var(--color-button);
 }
 
-button {
+.form-section button {
     display: block;
     width: 50%;
     padding: 12px;
@@ -89,7 +89,7 @@ button {
     margin: 0 auto;
 }
 
-button:hover {
+.form-section button:hover {
     background-color: var(--color-button-hover);
 }
 

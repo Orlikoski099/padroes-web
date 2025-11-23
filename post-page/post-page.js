@@ -105,7 +105,7 @@ async function hydratePostPage(postId) {
         const author = (postData.author || "").trim();
 
         titleEl.textContent = title || `Post ${postId}`;
-        document.title = `${titleEl.textContent} | ConsuBlog`;
+        document.title = `ConsuBlog -${titleEl.textContent} | ConsuBlog`;
 
         authorEl.textContent = author || "ConsuBlog";
 

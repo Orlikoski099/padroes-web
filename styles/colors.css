@@ -1,4 +1,6 @@
-:root {
+/* ===== TEMA CONSUMISTA (padrão) ===== */
+:root,
+[data-theme="consumista"] {
     /* Cores de fundo */
     --color-bg: #f7f7f9;
     --color-surface: #ffffff;
@@ -26,4 +28,186 @@
     --shadow-medium: 0 4px 6px rgba(0, 0, 0, 0.1);
     --shadow-light: 0 0 5px rgba(0, 0, 0, 0.3);
     --shadow-hover: 0 0 2px rgba(0, 0, 0, 0.3);
+}
+
+/* ===== TEMA CONSCIENTE (eco-soft revisado) ===== */
+[data-theme="consciente"] {
+    /* Fundos suaves e naturais */
+    --color-bg: #F5F8F4;
+    --color-surface: #FAFDF9;
+    --color-surface-alt: #E7F1E8;
+
+    /* Cores creme para destaques */
+    --color-cream: #FFFEF7;
+    --color-cream-hover: #FFF9E6;
+
+    /* Textos elegantes */
+    --color-text: #2F4F3E;
+    --color-text-light: #4C6B58;
+    --color-muted: #6F8C7D;
+    --color-muted-light: #8BA79A;
+
+    /* Bordas finas naturais */
+    --color-border: #C9DCCF;
+    --color-border-dark: #8DBBA2;
+
+    /* Destaques naturais */
+    --color-accent: #5BAF85;
+
+    /* Botões */
+    --color-button: #5BAF85;
+    --color-button-hover: #3F966C;
+
+    /* Sombras suaves */
+    --shadow-soft: 0 12px 32px rgba(91, 175, 133, 0.15);
+    --shadow-medium: 0 6px 16px rgba(91, 175, 133, 0.2);
+    --shadow-light: 0 0 12px rgba(91, 175, 133, 0.25);
+    --shadow-hover: 0 0 8px rgba(63, 150, 108, 0.35);
+}
+
+/* Transição suave entre temas */
+body {
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+* {
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* ===== ESTILOS ESPECIAIS PARA ADS NO TEMA CONSCIENTE ===== */
+[data-theme="consciente"] .ad {
+    display: none !important;
+}
+
+[data-theme="consciente"] .sidebar {
+    display: none !important;
+}
+
+[data-theme="consciente"] main,
+[data-theme="consciente"] .post-layout {
+    grid-template-columns: 1fr !important;
+}
+
+/* ===== POSTS NO TEMA CONSCIENTE ===== */
+[data-theme="consciente"] .post {
+    background: linear-gradient(135deg, var(--color-surface) 0%, var(--color-surface-alt) 100%);
+    border: 3px solid var(--color-border-dark);
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: var(--shadow-soft);
+    transition: all 0.3s ease;
+}
+
+[data-theme="consciente"] .post:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--color-button-hover);
+}
+
+[data-theme="consciente"] .post-content h3,
+[data-theme="consciente"] h1,
+[data-theme="consciente"] h2 {
+    color: var(--color-text);
+    text-shadow: 1px 1px 2px rgba(91, 175, 133, 0.15);
+}
+
+[data-theme="consciente"] .post-content,
+[data-theme="consciente"] .post-header {
+    border-color: var(--color-border-dark);
+    box-shadow: var(--shadow-medium);
+}
+
+[data-theme="consciente"] .post img {
+    border: 3px solid var(--color-border-dark);
+    border-radius: 12px;
+    box-shadow: var(--shadow-light);
+}
+
+/* ===== BOTÕES DE FORMULÁRIO NO TEMA CONSCIENTE ===== */
+[data-theme="consciente"] button[type="submit"],
+[data-theme="consciente"] input[type="submit"],
+[data-theme="consciente"] .form-section button {
+    background: linear-gradient(135deg, var(--color-button) 0%, var(--color-button-hover) 100%);
+    color: var(--color-surface);
+    border: 2px solid var(--color-border-dark);
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+[data-theme="consciente"] button[type="submit"]:hover,
+[data-theme="consciente"] input[type="submit"]:hover,
+[data-theme="consciente"] .form-section button:hover {
+    background: linear-gradient(135deg, var(--color-button-hover) 0%, var(--color-text-light) 100%);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-hover);
+}
+
+
+/* ===== HEADER NO TEMA CONSCIENTE ===== */
+[data-theme="consciente"] .top-bar {
+    background: linear-gradient(135deg, var(--color-button) 0%, var(--color-button-hover) 100%);
+    border-bottom: none;
+    box-shadow: 0 14px 32px rgba(91, 175, 133, 0.35);
+}
+
+[data-theme="consciente"] .logo {
+    color: var(--color-surface);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.15);
+    font-weight: 800;
+}
+
+[data-theme="consciente"] .menu a {
+    color: var(--color-bg);
+    font-weight: 600;
+}
+
+[data-theme="consciente"] .menu a:hover,
+[data-theme="consciente"] .menu a:focus-visible {
+    color: var(--color-surface);
+}
+
+[data-theme="consciente"] .menu a::after {
+    background-color: var(--color-surface);
+    height: 3px;
+}
+
+[data-theme="consciente"] .menu a.active {
+    color: var(--color-surface);
+    font-weight: 700;
+}
+
+/* Toggle do tema - background creme para contrastar com ícones */
+[data-theme="consciente"] .theme-toggle {
+    background-color: var(--color-cream) !important;
+    border: 2px solid var(--color-border-dark) !important;
+    box-shadow: var(--shadow-light) !important;
+}
+
+[data-theme="consciente"] .theme-toggle:hover {
+    background-color: var(--color-cream-hover) !important;
+    border-color: var(--color-text-light) !important;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-hover) !important;
+}
+
+/* ===== FOOTER NO TEMA CONSCIENTE ===== */
+[data-theme="consciente"] footer {
+    background: linear-gradient(135deg, var(--color-button-hover) 0%, var(--color-button) 100%);
+    color: var(--color-surface);
+    border-top: none;
+    box-shadow: 0 -14px 32px rgba(91, 175, 133, 0.35);
+}
+
+[data-theme="consciente"] footer p {
+    color: var(--color-bg);
+}
+
+[data-theme="consciente"] .socials img {
+    filter: brightness(0) invert(1);
+    opacity: 0.9;
+}
+
+[data-theme="consciente"] .socials a:hover img {
+    opacity: 1;
+    transform: scale(1.1);
 }
