@@ -1,0 +1,29 @@
+:root {
+    /* Cores de fundo */
+    --color-bg: #f7f7f9;
+    --color-surface: #ffffff;
+    --color-surface-alt: #fafafa;
+
+    /* Cores de texto */
+    --color-text: #232323;
+    --color-text-light: #555555;
+    --color-muted: #666666;
+    --color-muted-light: #999999;
+
+    /* Cores de borda */
+    --color-border: #e2e2e6;
+    --color-border-dark: #b4b4b4;
+
+    /* Cor de destaque */
+    --color-accent: #ff8a3d;
+
+    /* Cores de botão/interação */
+    --color-button: #777777;
+    --color-button-hover: #525252;
+
+    /* Sombras */
+    --shadow-soft: 0 12px 32px rgba(16, 24, 40, 0.08);
+    --shadow-medium: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --shadow-light: 0 0 5px rgba(0, 0, 0, 0.3);
+    --shadow-hover: 0 0 2px rgba(0, 0, 0, 0.3);
+}

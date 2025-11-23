@@ -18,16 +18,16 @@ main {
 }
 
 .newsletter h1 {
-    color: #000;
+    color: var(--color-text);
     text-align: center;
     margin-bottom: 30px;
 }
-        
+
 .newsletter-container {
     display: flex;
-    background-color: #FFF;
+    background-color: var(--color-surface);
     border-radius: 10px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    box-shadow: var(--shadow-medium);
     overflow: hidden;
 }
 
@@ -57,29 +57,29 @@ main {
 label {
     display: block;
     margin-bottom: 5px;
-    color: #000;
+    color: var(--color-text);
     font-weight: bold;
 }
 
 input {
     width: 100%;
     padding: 12px;
-    border: 1px solid #ddd;
+    border: 1px solid var(--color-border);
     border-radius: 10px;
     font-size: 14px;
 }
 
 input:focus {
     outline: none;
-    border-color: #777777;
+    border-color: var(--color-button);
 }
 
 button {
     display: block;
     width: 50%;
     padding: 12px;
-    background-color: #777777;
-    color: #FFF;
+    background-color: var(--color-button);
+    color: var(--color-surface);
     border: none;
     border-radius: 20px;
     font-size: 16px;
@@ -90,7 +90,7 @@ button {
 }
 
 button:hover {
-    background-color: #525252;
+    background-color: var(--color-button-hover);
 }
 
 @media (max-width: 768px) {
