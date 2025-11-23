@@ -4,23 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Newsletter - ConsuBlog</title>
-  <link rel="stylesheet" type="text/css" href="../home.css">
+  <link rel="stylesheet" href="/components/header/header.css">
+  <link rel="stylesheet" href="/components/footer/footer.css">
+  <link rel="stylesheet" type="text/css" href="/home.css">
   <link rel="stylesheet" href="newsletter.css">
 </head>
 
 <body>
-  <header class="header">
-    <div class="header-content">
-      <h1>ConsuBlog</h1>
-      <div class="menu-icon" id="menuToggle">☰</div>
-      <nav id="menu">
-        <a href="../home.html">Home</a>
-        <a href="#">Sobre</a>
-        <a href="../contact-us.html">Contato</a>
-        <a href="newsletter.html">Newsletter</a>
-      </nav>
-    </div>
-  </header>
+  <div id="header-placeholder"></div>
 
   <main>
     <section class="newsletter" aria-labelledby="newsletter-heading">
@@ -46,14 +37,9 @@
     </section>
   </main>
 
-  <footer>
-    <p>© 2025 ConsuBlog. Todos os direitos reservados.</p>
-  </footer>
+  <div id="footer-placeholder"></div>
 
-  <script>
-    const toggle = document.getElementById('menuToggle');
-    const menu = document.getElementById('menu');
-    toggle.addEventListener('click', () => menu.classList.toggle('active'));
-  </script>
+  <script src="/components/header/header.js"></script>
+  <script src="/components/footer/footer.js"></script>
 </body>
 </html>

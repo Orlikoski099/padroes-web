@@ -3,23 +3,14 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="components/header/header.css">
+    <link rel="stylesheet" href="components/footer/footer.css">
     <link rel="stylesheet" href="home.css">
     <link rel="stylesheet" href="contact-us.css">
     <title>Entre em contato</title>
   </head>
   <body>
-    <header class="header">
-      <div class="header-content">
-        <h1>ConsuBlog</h1>
-        <div class="menu-icon" id="menuToggle">☰</div>
-        <nav id="menu">
-          <a href="home.html">Home</a>
-          <a href="#">Sobre</a>
-          <a href="contact-us.html">Contato</a>
-          <a href="newsletter/newsletter.html">Newsletter</a>
-        </nav>
-      </div>
-    </header>
+    <div id="header-placeholder"></div>
     <main>
       <section class="contact-us">
         <h2>Entre em contato</h2>
@@ -61,13 +52,8 @@
         </form>
       </section>
     </main>
-    <footer>
-      <p>© 2025 ConsuBlog. Todos os direitos reservados.</p>
-    </footer>
-    <script>
-      const toggle = document.getElementById("menuToggle");
-      const menu = document.getElementById("menu");
-      toggle.addEventListener("click", () => menu.classList.toggle("active"));
-    </script>
+    <div id="footer-placeholder"></div>
+    <script src="components/header/header.js"></script>
+    <script src="components/footer/footer.js"></script>
   </body>
 </html>

@@ -1,0 +1,30 @@
+footer {
+    background-color: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+    text-align: center;
+    padding: 1.5rem 0;
+    margin-top: 4rem;
+}
+
+footer p {
+    color: var(--color-muted);
+}
+
+footer .socials {
+    margin-top: 0.75rem;
+    display: flex;
+    justify-content: center;
+    gap: 1.25rem;
+}
+
+footer .socials img {
+    width: 22px;
+    height: 22px;
+    opacity: 0.8;
+    transition: opacity 0.2s ease;
+}
+
+footer .socials img:hover,
+footer .socials img:focus-visible {
+    opacity: 1;
+}
