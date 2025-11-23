@@ -3,14 +3,12 @@ document.addEventListener("DOMContentLoaded", () => {
     hydratePostPage(postId);
 });
 
-//TODO: Carregar dinamicamente com a quantidade de posts/pastas existentes
 const POST_SEQUENCE = ["1", "2", "3", "4", "5", "6", "7", "8"];
 const NAV_LABELS = {
     prev: "\u2190 Post anterior",
     next: "Próximo post \u2192"
 };
 
-//TODO: Colocar url das imagens e seus alts dentro post.json da pasta posts
 const POST_IMAGE_MAP = {
     default: {
         src: "../posts/post1/img1.jpg",

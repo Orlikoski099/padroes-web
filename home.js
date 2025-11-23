@@ -1,4 +1,3 @@
-// Carregar dinamicamente de um JS só, e usar ele de serviço global para obter os posts
 const POST_SEQUENCE = ["1", "2", "3", "4", "5", "6", "7", "8"];
 
 const HOME_IMAGE_MAP = {
@@ -101,7 +100,6 @@ async function fetchPosts() {
                 content: Array.isArray(data.content) ? data.content : []
             };
         } catch (error) {
-            console.warn(error.message);
             return null;
         }
     });

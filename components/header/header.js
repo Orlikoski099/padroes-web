@@ -10,7 +10,6 @@ document.addEventListener('DOMContentLoaded', () => {
     .then(html => {
       headerPlaceholder.innerHTML = html;
 
-      // Marca a pagina ativa no menu
       const currentPath = window.location.pathname;
       const menuLinks = headerPlaceholder.querySelectorAll('.menu a');
 
@@ -26,7 +25,6 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       });
 
-      // Controle do menu mobile
       const menu = headerPlaceholder.querySelector('.menu');
       const menuToggle = headerPlaceholder.querySelector('.menu-toggle');
 
@@ -34,14 +32,18 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
+      menu.setAttribute('aria-hidden', String(window.innerWidth <= 900));
+
       const closeMenu = () => {
         menu.classList.remove('open');
         menuToggle.setAttribute('aria-expanded', 'false');
+        menu.setAttribute('aria-hidden', String(window.innerWidth <= 900));
       };
 
       const toggleMenu = () => {
         const isOpen = menu.classList.toggle('open');
         menuToggle.setAttribute('aria-expanded', String(isOpen));
+        menu.setAttribute('aria-hidden', String(!isOpen));
       };
 
       menuToggle.addEventListener('click', event => {
@@ -60,9 +62,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
 
       window.addEventListener('resize', () => {
-        if (window.innerWidth > 900) {
-          closeMenu();
-        }
+        closeMenu();
       });
 
       window.addEventListener('keyup', event => {
