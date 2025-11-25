@@ -163,5 +163,46 @@ main p {
   .post img {
     width: 100%;
     height: auto;
+ 
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /* permite que o nav desça */
+    position: sticky;
+    top: 0;
+  }
+
+  header h1 {
+    font-size: 1.8rem;
+    margin: 0;
+  }
+
+  .menu-icon {
+    display: block;
+    font-size: 2rem;
+    cursor: pointer;
+  }
+
+  
+  nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+    align-items: center;
+    margin-top: 10px;
+  }
+
+  
+  nav.active {
+    display: flex;
+  }
+
+  nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
   }
 }
