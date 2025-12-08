@@ -1,67 +1,73 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ConsuBlog - Home</title>
-  <link rel="stylesheet" href="styles/colors.css">
-  <link rel="stylesheet" href="styles/theme-animations.css">
-  <link rel="stylesheet" href="components/header/header.css">
-  <link rel="stylesheet" href="components/footer/footer.css">
-  <link rel="stylesheet" type="text/css" href="home.css">
-  <link rel="icon" href="favicon.ico" type="image/x-icon">
-</head>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ConsuBlog - Home</title>
+    <link rel="stylesheet" href="styles/colors.css" />
+    <link rel="stylesheet" href="styles/theme-animations.css" />
+    <link rel="stylesheet" href="components/header/header.css" />
+    <link rel="stylesheet" href="components/footer/footer.css" />
+    <link rel="stylesheet" href="components/ad/video-ad.css" />
+    <link rel="stylesheet" type="text/css" href="home.css" />
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  </head>
 
-<body>
-  <div id="header-placeholder"></div>
+  <body>
+    <div id="video-ad-placeholder"></div>
+    <div id="header-placeholder"></div>
 
-  <main>
-    <aside class="sidebar left" aria-label="Publicidade">
-      <div class="ad">Amazon</div>
-      <div class="ad desktop">Havan</div>
-      <div class="ad desktop">Decolar</div>
-      <div class="ad desktop">Outback</div>
-    </aside>
+    <main>
+      <aside class="sidebar left" aria-label="Publicidade">
+        <div class="ad">Amazon</div>
+        <div class="ad desktop">Havan</div>
+        <div class="ad desktop">Decolar</div>
+        <div class="ad desktop">Outback</div>
+      </aside>
 
-    <div class="content">
-      <h2>Bem-vindo ao ConsuBlog</h2>
-  
-      <p>
-        Vivemos em uma era em que comprar se tornou mais do que uma necessidade — virou um estilo de vida.
-        A cada clique, somos cercados por anúncios que prometem felicidade, status e pertencimento.
-        Mas será que precisamos de tudo o que consumimos?
-      </p>
-  
-      <p>
-        O ConsuBlog nasce com o propósito de questionar, refletir e entender o impacto do consumismo no nosso cotidiano.
-        Aqui, falamos sobre como as marcas nos influenciam, os diferentes tipos de consumo e, principalmente,
-        como é possível viver de forma mais consciente — sem abrir mão do que realmente importa.
-      </p>
-  
-      <p>
-        Junte-se a nós nessa jornada de descobertas e repensar hábitos.
-        Porque consumir é inevitável, mas consumir com consciência é uma escolha que todos podemos fazer.
-      </p>
-  
-      <section class="posts" id="posts-container">
-        <p class="posts-message">Carregando posts...</p>
-      </section>
-    </div>
+      <div class="content">
+        <h2>Bem-vindo ao ConsuBlog</h2>
 
-    <aside class="sidebar right" aria-label="Publicidade">
-      <div class="ad">Shopee</div>
-      <div class="ad desktop">Spotify</div>
-      <div class="ad desktop">Uber</div>
-      <div class="ad desktop">Airbnb</div>
-    </aside>
-  </main>
+        <p>
+          Vivemos em uma era em que comprar se tornou mais do que uma
+          necessidade — virou um estilo de vida. A cada clique, somos cercados
+          por anúncios que prometem felicidade, status e pertencimento. Mas será
+          que precisamos de tudo o que consumimos?
+        </p>
 
-  <div id="footer-placeholder"></div>
+        <p>
+          O ConsuBlog nasce com o propósito de questionar, refletir e entender o
+          impacto do consumismo no nosso cotidiano. Aqui, falamos sobre como as
+          marcas nos influenciam, os diferentes tipos de consumo e,
+          principalmente, como é possível viver de forma mais consciente — sem
+          abrir mão do que realmente importa.
+        </p>
 
-  <script src="scripts/theme-toggle.js"></script>
-  <script src="components/header/header.js"></script>
-  <script src="components/footer/footer.js"></script>
-  <script src="home.js"></script>
+        <p>
+          Junte-se a nós nessa jornada de descobertas e repensar hábitos. Porque
+          consumir é inevitável, mas consumir com consciência é uma escolha que
+          todos podemos fazer.
+        </p>
 
-</body>
+        <section class="posts" id="posts-container">
+          <p class="posts-message">Carregando posts...</p>
+        </section>
+      </div>
+
+      <aside class="sidebar right" aria-label="Publicidade">
+        <div class="ad">Shopee</div>
+        <div class="ad desktop">Spotify</div>
+        <div class="ad desktop">Uber</div>
+        <div class="ad desktop">Airbnb</div>
+      </aside>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="scripts/theme-toggle.js"></script>
+    <script src="components/header/header.js"></script>
+    <script src="components/footer/footer.js"></script>
+    <script src="components/ad/video-ad.js"></script>
+    <script src="home.js"></script>
+  </body>
 </html>

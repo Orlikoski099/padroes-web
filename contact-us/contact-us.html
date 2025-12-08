@@ -1,47 +1,64 @@
 <!DOCTYPE html>
 <html lang="pt-br">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/styles/colors.css">
-    <link rel="stylesheet" href="/styles/theme-animations.css">
-    <link rel="stylesheet" href="/components/header/header.css">
-    <link rel="stylesheet" href="/components/footer/footer.css">
-    <link rel="stylesheet" href="/home.css">
-    <link rel="stylesheet" href="/contact-us/contact-us.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/styles/colors.css" />
+    <link rel="stylesheet" href="/styles/theme-animations.css" />
+    <link rel="stylesheet" href="/components/header/header.css" />
+    <link rel="stylesheet" href="/components/footer/footer.css" />
+    <link rel="stylesheet" href="/home.css" />
+    <link rel="stylesheet" href="/contact-us/contact-us.css" />
+    <link rel="stylesheet" href="/components/ad/video-ad.css" />
     <title>ConsuBlog - Entre em contato</title>
   </head>
   <body>
     <div id="header-placeholder"></div>
+    <div id="video-ad-placeholder"></div>
     <main>
       <section class="contact-us">
         <h2>Entre em contato</h2>
         <form id="contact-us-form">
-          <label for="input-name">Nome</label>
+          <label for="input-name">
+            Nome
+            <span class="required-asterisk">*</span>
+          </label>
           <input
             type="text"
             name="input-name"
             id="input-name"
             placeholder="Nome"
             required
-          >
-          <label for="input-email">Email</label>
+          />
+
+          <label for="input-email">
+            Email
+            <span class="required-asterisk">*</span>
+          </label>
           <input
             type="email"
             name="input-email"
             id="input-email"
             placeholder="Email"
             required
-          >
-          <label for="input-subject">Assunto</label>
+          />
+
+          <label for="input-subject">
+            Assunto
+            <span class="required-asterisk">*</span>
+          </label>
           <input
             type="text"
             name="input-subject"
             id="input-subject"
             placeholder="Assunto"
             required
-          >
-          <label for="textarea-message">Mensagem</label>
+          />
+
+          <label for="textarea-message">
+            Mensagem
+            <span class="required-asterisk">*</span>
+          </label>
           <textarea
             name="textarea-message"
             id="textarea-message"
@@ -50,7 +67,8 @@
             required
             rows="10"
           ></textarea>
-          <input type="submit" value="Enviar">
+
+          <input type="submit" value="Enviar" />
         </form>
       </section>
     </main>
@@ -58,5 +76,7 @@
     <script src="/scripts/theme-toggle.js"></script>
     <script src="/components/header/header.js"></script>
     <script src="/components/footer/footer.js"></script>
+    <script src="/components/ad/video-ad.js"></script>
+    <script src="/contact-us/contact-us.js"></script>
   </body>
 </html>
