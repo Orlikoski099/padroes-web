@@ -39,6 +39,46 @@ const HOME_IMAGE_MAP = {
     }
 };
 
+//Mapa de imagens para o tema consciente
+const HOME_IMAGE_MAP_CONSCIENTE = {
+    default: {
+        src: "posts/post1/img1.jpg",
+        alt: "Imagem ilustrativa no tema consciente"
+    },
+    "1": {
+        src: "posts/post1/img1-clr.jpg",
+        alt: "Pessoas observando diversos itens de consumo"
+    },
+    "2": {
+        src: "posts/post2/img2-clr.jpg",
+        alt: "Pessoa carregando múltiplas sacolas de compras"
+    },
+    "3": {
+        src: "posts/post3/img3-clr.gif",
+        alt: "Pessoa sendo engolida por um celular representando consumo digital"
+    },
+    "4": {
+        src: "posts/post4/img4-clr.jpeg",
+        alt: "Composição com estímulos visuais de consumo"
+    },
+    "5": {
+        src: "posts/post5/img5-clr.webp",
+        alt: "Produtos variados simbolizando diferentes tipos de consumo"
+    },
+    "6": {
+        src: "posts/post6/img6-clr.webp",
+        alt: "Pessoa refletindo sobre compras em excesso"
+    },
+    "7": {
+        src: "posts/post5/img5-clr.webp",
+        alt: "Produtos variados simbolizando diferentes tipos de consumo"
+    },
+    "8": {
+        src: "posts/post6/img6-clr.webp",
+        alt: "Pessoa refletindo sobre compras em excesso"
+    }
+};
+
 document.addEventListener("DOMContentLoaded", () => {
     setupMenuToggle();
     renderHomePosts();
@@ -109,7 +149,16 @@ async function fetchPosts() {
 }
 
 function createPostCard(post) {
-    const imageInfo = HOME_IMAGE_MAP[post.id] || HOME_IMAGE_MAP.default;
+    //const imageInfo = HOME_IMAGE_MAP[post.id] || HOME_IMAGE_MAP.default;
+    const currentTheme = document.documentElement.getAttribute("data-theme");
+
+    let imageInfo;
+    if (currentTheme === "consciente") {
+        imageInfo = HOME_IMAGE_MAP_CONSCIENTE[post.id] || HOME_IMAGE_MAP_CONSCIENTE.default;
+        } else {
+            imageInfo = HOME_IMAGE_MAP[post.id] || HOME_IMAGE_MAP.default;
+        }
+
 
     const article = document.createElement("article");
     article.className = "post";
