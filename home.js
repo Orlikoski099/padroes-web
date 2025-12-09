@@ -150,6 +150,7 @@ async function fetchPosts() {
 
 function createPostCard(post) {
     //const imageInfo = HOME_IMAGE_MAP[post.id] || HOME_IMAGE_MAP.default;
+    //seleção das imagens baseado no tema
     const currentTheme = document.documentElement.getAttribute("data-theme");
 
     let imageInfo;
