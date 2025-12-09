@@ -4,13 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>ConsuBlog - Newsletter</title>
-    <link rel="stylesheet" href="/styles/colors.css" />
-    <link rel="stylesheet" href="/styles/theme-animations.css" />
-    <link rel="stylesheet" href="/components/ad/video-ad.css" />
-    <link rel="stylesheet" href="/components/header/header.css" />
-    <link rel="stylesheet" href="/components/footer/footer.css" />
-    <link rel="stylesheet" type="text/css" href="/home.css" />
-    <link rel="stylesheet" href="/newsletter/newsletter.css" />
+    <link rel="stylesheet" href="../styles/colors.css" />
+    <link rel="stylesheet" href="../styles/theme-animations.css" />
+    <link rel="stylesheet" href="../components/ad/video-ad.css" />
+    <link rel="stylesheet" href="../components/header/header.css" />
+    <link rel="stylesheet" href="../components/footer/footer.css" />
+    <link rel="stylesheet" type="text/css" href="../home.css" />
+    <link rel="stylesheet" href="newsletter.css" />
   </head>
 
   <body>
@@ -18,7 +18,41 @@
     <div id="header-placeholder"></div>
 
     <main>
+      <aside class="sidebar left" aria-label="Publicidade">
+        <div class="ad">
+          <img
+            src="../components/ad/images/adobe.jpg"
+            alt="Anúncio da Adobe"
+            loading="lazy"
+          />
+        </div>
+        <div class="ad desktop">
+          <img
+            src="../components/ad/images/webmotors.png"
+            alt="Anúncio da Webmotors"
+            loading="lazy"
+          />
+        </div>
+      </aside>
+
       <section class="newsletter" aria-labelledby="newsletter-heading">
+        <div class="top-ads" aria-label="Publicidade">
+          <div class="ad horizontal">
+            <img
+              src="../MagazineLuiza1.gif"
+              alt="Anúncio da Magazine Luiza"
+              loading="lazy"
+            />
+          </div>
+          <div class="ad horizontal">
+            <img
+              src="../MercadoLivre1.gif"
+              alt="Anúncio do Mercado Livre"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
         <h1 id="newsletter-heading">Inscreva-se em nossa Newsletter</h1>
         <div class="newsletter-container">
           <div class="image-section">
@@ -28,39 +62,75 @@
             />
           </div>
           <div class="form-section">
-            <form>
+            <form aria-label="Formulário de inscrição na newsletter">
               <div class="form-group">
-                <label for="nome">Nome Completo</label>
+                <label for="nome">Nome Completo <span class="required" aria-label="obrigatório">*</span></label>
                 <input
                   type="text"
                   id="nome"
                   name="nome"
                   placeholder="Digite seu nome completo"
                   required
+                  aria-required="true"
                 />
               </div>
               <div class="form-group">
-                <label for="email">E-mail</label>
+                <label for="email">E-mail <span class="required" aria-label="obrigatório">*</span></label>
                 <input
                   type="email"
                   id="email"
                   name="email"
                   placeholder="Digite seu e-mail"
                   required
+                  aria-required="true"
                 />
               </div>
               <button type="submit">Inscrever</button>
             </form>
           </div>
         </div>
+
+        <div class="bottom-ads" aria-label="Publicidade">
+          <div class="ad horizontal">
+            <img
+              src="../spotify4.gif"
+              alt="Anúncio do Spotify"
+              loading="lazy"
+            />
+          </div>
+          <div class="ad horizontal">
+            <img
+              src="../celular3.gif"
+              alt="Anúncio de Celular"
+              loading="lazy"
+            />
+          </div>
+        </div>
       </section>
+
+      <aside class="sidebar right" aria-label="Publicidade">
+        <div class="ad">
+          <img
+            src="../components/ad/images/starlink.png"
+            alt="Anúncio da Starlink"
+            loading="lazy"
+          />
+        </div>
+        <div class="ad desktop">
+          <img
+            src="../components/ad/images/netshoes4.png"
+            alt="Anúncio da Netshoes"
+            loading="lazy"
+          />
+        </div>
+      </aside>
     </main>
 
     <div id="footer-placeholder"></div>
 
-    <script src="/scripts/theme-toggle.js"></script>
-    <script src="/components/header/header.js"></script>
-    <script src="/components/footer/footer.js"></script>
-    <script src="/components/ad/video-ad.js"></script>
+    <script src="../scripts/theme-toggle.js"></script>
+    <script src="../components/header/header.js"></script>
+    <script src="../components/footer/footer.js"></script>
+    <script src="../components/ad/video-ad.js"></script>
   </body>
 </html>
