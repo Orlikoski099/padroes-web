@@ -47,45 +47,6 @@ const POST_IMAGE_MAP = {
         alt: "Pessoa refletindo sobre compras em excesso"
     }
 };
-//imagens tema consiente
-const POST_IMAGE_MAP_CONSCIENTE = {
-    default: {
-        src: "../posts/post1/img1.jpg",
-        alt: "Pessoas observando diversos itens de consumo"
-    },
-    "1": {
-        src: "../posts/post1/img1.jpg",
-        alt: "Pessoas observando diversos itens de consumo"
-    },
-    "2": {
-        src: "../posts/post2/img2-clr.jpg",
-        alt: "Pessoa carregando múltiplas sacolas de compras"
-    },
-    "3": {
-        src: "../posts/post3/img3-clr.gif",
-        alt: "Pessoa sendo engolida por um celular representando consumo digital"
-    },
-    "4": {
-        src: "../posts/post4/img4-clr.jpeg",
-        alt: "Composição com estímulos visuais de consumo"
-    },
-    "5": {
-        src: "../posts/post5/img5-clr.webp",
-        alt: "Produtos variados simbolizando diferentes tipos de consumo"
-    },
-    "6": {
-        src: "../posts/post6/img6-clr.jpeg",
-        alt: "Pessoa refletindo sobre compras em excesso"
-    },
-    "7": {
-        src: "../posts/post5/img5-clr.webp",
-        alt: "Produtos variados simbolizando diferentes tipos de consumo"
-    },
-    "8": {
-        src: "../posts/post6/img6-clr.jpeg",
-        alt: "Pessoa refletindo sobre compras em excesso"
-    }
-};
 
 function resolvePostId(search) {
     if (!search) {
@@ -121,18 +82,9 @@ async function hydratePostPage(postId) {
     const contentEl = document.getElementById("post-content");
     const imageEl = document.getElementById("post-image");
 
-    //const imageInfo = POST_IMAGE_MAP[postId] || POST_IMAGE_MAP.default;
-    // Detecta o tema atual
-    const currentTheme = document.documentElement.getAttribute("data-theme");
-
-    // Seleciona o mapa de imagens baseado no tema
-    let imageInfo;
-        if (currentTheme === "consciente") {
-            imageInfo = POST_IMAGE_MAP_CONSCIENTE[postId] || POST_IMAGE_MAP_CONSCIENTE.default;
-        } else {
-            imageInfo = POST_IMAGE_MAP[postId] || POST_IMAGE_MAP.default;
-        }
-
+    // Sempre usa o mapa padrão (sem -clr)
+    // O theme-toggle.js vai trocar as imagens automaticamente
+    const imageInfo = POST_IMAGE_MAP[postId] || POST_IMAGE_MAP.default;
 
     imageEl.src = imageInfo.src;
     imageEl.alt = imageInfo.alt;

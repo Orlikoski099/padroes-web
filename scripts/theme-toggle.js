@@ -87,6 +87,63 @@
         }
     };
 
+    const updatePostImages = (toConsciente) => {
+        const postImages = document.querySelectorAll('.post img');
+
+        postImages.forEach((img) => {
+            const currentSrc = img.src;
+
+            // Extrai o caminho base e extensão
+            const urlObj = new URL(currentSrc);
+            const pathname = urlObj.pathname;
+
+            let newPath;
+
+            if (toConsciente) {
+                // Se já tem -clr, não faz nada
+                if (pathname.includes('-clr')) {
+                    return;
+                }
+                // Adiciona -clr antes da extensão, mantendo o formato original
+                newPath = pathname.replace(/(\.[^.]+)$/, '-clr$1');
+            } else {
+                // Remove -clr se existir, mantendo o formato original
+                if (!pathname.includes('-clr')) {
+                    return;
+                }
+                newPath = pathname.replace(/-clr(\.[^.]+)$/, '$1');
+            }
+
+            img.src = urlObj.origin + newPath;
+        });
+
+        // Atualiza também a imagem principal da página de post (se existir)
+        const postPageImage = document.getElementById('post-image');
+        if (postPageImage) {
+            const currentSrc = postPageImage.src;
+            const urlObj = new URL(currentSrc);
+            const pathname = urlObj.pathname;
+
+            let newPath;
+
+            if (toConsciente) {
+                if (pathname.includes('-clr')) {
+                    return;
+                }
+                // Adiciona -clr antes da extensão, mantendo o formato original
+                newPath = pathname.replace(/(\.[^.]+)$/, '-clr$1');
+            } else {
+                if (!pathname.includes('-clr')) {
+                    return;
+                }
+                // Remove -clr, mantendo o formato original
+                newPath = pathname.replace(/-clr(\.[^.]+)$/, '$1');
+            }
+
+            postPageImage.src = urlObj.origin + newPath;
+        }
+    };
+
     const animateToConscious = () => {
         const ads = document.querySelectorAll('.ad');
 
@@ -111,6 +168,9 @@
                 }, index * 120);
             });
         }, 500);
+
+        // Atualiza as imagens para o tema consciente
+        updatePostImages(true);
     };
 
     const animateToConsumista = () => {
@@ -139,11 +199,19 @@
                 }, index * 100);
             });
         }, 100);
+
+        // Atualiza as imagens para o tema consumista
+        updatePostImages(false);
     };
 
     const initTheme = () => {
         const savedTheme = getSavedTheme();
         applyTheme(savedTheme);
+
+        // Atualiza as imagens de acordo com o tema inicial
+        setTimeout(() => {
+            updatePostImages(savedTheme === THEME_CONSCIENTE);
+        }, 100);
 
         const checkButton = setInterval(() => {
             const toggleButton = document.getElementById('theme-toggle');

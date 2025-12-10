@@ -13,65 +13,116 @@
     <title>ConsuBlog - Entre em contato</title>
   </head>
   <body>
-    <div id="header-placeholder"></div>
     <div id="video-ad-placeholder"></div>
+    <div id="header-placeholder"></div>
+
     <main>
-      <section class="contact-us">
-        <h2>Entre em contato</h2>
-        <form id="contact-us-form">
-          <label for="input-name">
-            Nome
-            <span class="required-asterisk">*</span>
-          </label>
-          <input
-            type="text"
-            name="input-name"
-            id="input-name"
-            placeholder="Nome"
-            required
+      <aside class="sidebar left" aria-label="Publicidade">
+        <div class="ad">
+          <img
+            src="/assets/images/adobe.jpg"
+            alt="Anúncio da Adobe"
+            loading="lazy"
           />
-
-          <label for="input-email">
-            Email
-            <span class="required-asterisk">*</span>
-          </label>
-          <input
-            type="email"
-            name="input-email"
-            id="input-email"
-            placeholder="Email"
-            required
+        </div>
+        <div class="ad desktop">
+          <img
+            src="/assets/images/webmotors.png"
+            alt="Anúncio da Webmotors"
+            loading="lazy"
           />
+        </div>
+      </aside>
 
-          <label for="input-subject">
-            Assunto
-            <span class="required-asterisk">*</span>
-          </label>
-          <input
-            type="text"
-            name="input-subject"
-            id="input-subject"
-            placeholder="Assunto"
-            required
-          />
+      <section class="contact-us" aria-labelledby="contact-heading">
+        <h1 id="contact-heading">Entre em contato</h1>
 
-          <label for="textarea-message">
-            Mensagem
-            <span class="required-asterisk">*</span>
-          </label>
-          <textarea
-            name="textarea-message"
-            id="textarea-message"
-            placeholder="Mensagem"
-            maxlength="200"
-            required
-            rows="10"
-          ></textarea>
+        <div class="contact-container">
+          <form id="contact-us-form" aria-label="Formulário de contato">
+            <div class="form-group">
+              <label for="input-name">
+                Nome Completo
+                <span class="required" aria-label="obrigatório">*</span>
+              </label>
+              <input
+                type="text"
+                name="input-name"
+                id="input-name"
+                placeholder="Digite seu nome completo"
+                required
+                aria-required="true"
+              />
+            </div>
 
-          <input type="submit" value="Enviar" />
-        </form>
+            <div class="form-group">
+              <label for="input-email">
+                E-mail
+                <span class="required" aria-label="obrigatório">*</span>
+              </label>
+              <input
+                type="email"
+                name="input-email"
+                id="input-email"
+                placeholder="Digite seu e-mail"
+                required
+                aria-required="true"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="input-subject">
+                Assunto
+                <span class="required" aria-label="obrigatório">*</span>
+              </label>
+              <input
+                type="text"
+                name="input-subject"
+                id="input-subject"
+                placeholder="Digite o assunto"
+                required
+                aria-required="true"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="textarea-message">
+                Mensagem
+                <span class="required" aria-label="obrigatório">*</span>
+              </label>
+              <textarea
+                name="textarea-message"
+                id="textarea-message"
+                placeholder="Digite sua mensagem (máximo 400 caracteres)"
+                maxlength="400"
+                required
+                aria-required="true"
+                rows="6"
+              ></textarea>
+            </div>
+
+            <button type="submit">Enviar</button>
+          </form>
+        </div>
       </section>
+
+      <aside class="sidebar right" aria-label="Publicidade">
+        <div class="ad">
+          <img
+            src="/assets/images/starlink.png"
+            alt="Anúncio da Starlink"
+            loading="lazy"
+          />
+        </div>
+        <div class="ad desktop">
+          <img
+            src="/assets/images/netshoes4.png"
+            alt="Anúncio da Netshoes"
+            loading="lazy"
+          />
+        </div>
+      </aside>
     </main>
+
     <div id="footer-placeholder"></div>
     <script src="/scripts/theme-toggle.js"></script>
     <script src="/components/header/header.js"></script>
