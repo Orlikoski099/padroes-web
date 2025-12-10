@@ -123,6 +123,17 @@ body {
     box-shadow: var(--shadow-light);
 }
 
+/* Links de texto no tema consciente */
+[data-theme="consciente"] main a {
+    color: var(--color-button);
+}
+
+[data-theme="consciente"] main a:hover,
+[data-theme="consciente"] main a:focus-visible {
+    color: var(--color-button-hover);
+    text-decoration: underline;
+}
+
 /* ===== BOTÕES DE FORMULÁRIO NO TEMA CONSCIENTE ===== */
 [data-theme="consciente"] button[type="submit"],
 [data-theme="consciente"] input[type="submit"],
@@ -174,6 +185,22 @@ body {
 [data-theme="consciente"] .menu a.active {
     color: var(--color-surface);
     font-weight: 700;
+}
+
+/* Menu mobile no tema consciente - cor legível sobre fundo branco */
+@media (max-width: 900px) {
+    [data-theme="consciente"] .menu a {
+        color: var(--color-button);
+    }
+
+    [data-theme="consciente"] .menu a:hover,
+    [data-theme="consciente"] .menu a:focus-visible {
+        color: var(--color-button-hover);
+    }
+
+    [data-theme="consciente"] .menu a.active {
+        color: var(--color-button-hover);
+    }
 }
 
 /* Toggle do tema - background creme para contrastar com ícones */
