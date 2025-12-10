@@ -34,6 +34,14 @@
     min-height: 200px;
 }
 
+.sidebar.left {
+    align-items: flex-end;
+}
+
+.sidebar.right {
+    align-items: flex-start;
+}
+
 .ad.mobile {
     display: none;
 }

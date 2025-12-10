@@ -112,13 +112,23 @@ button[type="submit"]:hover {
     min-height: auto;
   }
 
-  .sidebar {
-    order: -1;
+  .sidebar.left {
+    order: 0;
+    align-items: center;
   }
 
   .contact-us {
     max-width: 100%;
-    order: 0;
+    order: 1;
+  }
+
+  .sidebar.right {
+    order: 2;
+    align-items: center;
+  }
+
+  .sidebar {
+    width: 100%;
   }
 
   .contact-us h1 {

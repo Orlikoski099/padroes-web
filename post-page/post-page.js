@@ -127,7 +127,15 @@ function renderPostSections(container, sections) {
         return;
     }
 
-    sections.forEach((section) => {
+    const inlineAds = [
+        { src: "/assets/gifs/MagazineLuiza1.gif", alt: "Anúncio da Magazine Luiza" },
+        { src: "/assets/images/starlink.png", alt: "Anúncio da Starlink" },
+        { src: "/assets/gifs/celular3.gif", alt: "Anúncio de Celular" },
+        { src: "/assets/gifs/americanas4.gif", alt: "Anúncio da Americanas" },
+        { src: "/assets/images/netshoes4.png", alt: "Anúncio da Netshoes" }
+    ];
+
+    sections.forEach((section, index) => {
         const sectionWrapper = document.createElement("section");
         sectionWrapper.className = "post-section";
 
@@ -150,6 +158,21 @@ function renderPostSections(container, sections) {
         }
 
         container.appendChild(sectionWrapper);
+
+        // Adiciona ad a cada 2 seções (após seção 1, 3, 5, etc)
+        if ((index + 1) % 2 === 0 && index < sections.length - 1) {
+            const adIndex = Math.floor(index / 2) % inlineAds.length;
+            const adData = inlineAds[adIndex];
+
+            const adWrapper = document.createElement("div");
+            adWrapper.className = "post-inline-ad";
+            adWrapper.innerHTML = `
+                <div class="ad horizontal">
+                    <img src="${adData.src}" alt="${adData.alt}" loading="lazy" />
+                </div>
+            `;
+            container.appendChild(adWrapper);
+        }
     });
 
     if (!container.childNodes.length) {
