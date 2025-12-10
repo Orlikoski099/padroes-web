@@ -2,11 +2,11 @@ document.addEventListener("DOMContentLoaded", () => {
   const adPlaceholder = document.getElementById("video-ad-placeholder");
 
   const videos = [
-    "/components/ad/videos/video1.mp4",
-    "/components/ad/videos/video2.mp4",
-    "/components/ad/videos/video3.mp4",
-    "/components/ad/videos/video4.mp4",
-    "/components/ad/videos/video5.mp4",
+    "/assets/videos/video1.mp4",
+    "/assets/videos/video2.mp4",
+    "/assets/videos/video3.mp4",
+    "/assets/videos/video4.mp4",
+    "/assets/videos/video5.mp4",
   ];
 
   if (adPlaceholder) {
