@@ -27,7 +27,7 @@ const POST_IMAGE_MAP = {
         alt: "Pessoa sendo engolida por um celular representando consumo digital"
     },
     "4": {
-        src: "../posts/post4/img4.jpeg",
+        src: "../posts/post4/img4.webp",
         alt: "Composição com estímulos visuais de consumo"
     },
     "5": {

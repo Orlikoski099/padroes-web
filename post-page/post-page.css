@@ -90,18 +90,6 @@ a {
     gap: 1rem;
 }
 
-.ad {
-    background-color: var(--color-surface);
-    border: 1px dashed var(--color-border);
-    border-radius: 14px;
-    padding: 2.5rem 1rem;
-    text-align: center;
-    font-weight: 600;
-    color: var(--color-accent);
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-}
-
 .post-content {
     background-color: var(--color-surface);
     border: 1px solid var(--color-border);
@@ -178,11 +166,7 @@ a {
     .sidebar {
         flex-direction: row;
         justify-content: center;
-    }
-
-    .ad {
-        flex: 1;
-        padding: 1.5rem 0.75rem;
+        gap: 1.5rem;
     }
 }
 

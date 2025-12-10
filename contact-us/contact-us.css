@@ -23,36 +23,6 @@ main {
   flex-shrink: 0;
 }
 
-.ad {
-  background-color: var(--color-surface-alt);
-  border: 1px solid var(--color-border);
-  border-radius: 14px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
-  width: 200px;
-  overflow: hidden;
-  padding: 0;
-  transition: transform 180ms ease, box-shadow 180ms ease;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.ad.mobile {
-  display: none;
-}
-
-.ad img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
-
-.ad:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.1);
-}
-
 .contact-us {
   width: 100%;
   max-width: 800px;
@@ -144,21 +114,6 @@ button[type="submit"]:hover {
 
   .sidebar {
     order: -1;
-  }
-
-  .ad.desktop {
-    display: none;
-  }
-
-  .ad.mobile {
-    display: flex;
-    margin-bottom: 40px;
-  }
-
-  .ad {
-    width: 100%;
-    max-width: 100%;
-    margin-bottom: 20px;
   }
 
   .contact-us {
